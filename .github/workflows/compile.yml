@@ -3,6 +3,7 @@ name: Batch Compile Rule Sets
 on:
   push:
     branches: [ "main" ]
+    paths: ["*.list"]
   workflow_dispatch:
 
 jobs:

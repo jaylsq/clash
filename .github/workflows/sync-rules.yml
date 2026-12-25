@@ -1,0 +1,43 @@
+name: Sync proxy rules
+on:
+  schedule:
+    - cron: '17 20 * * *'  # 04:17 China Standard Time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-rules.yml'
+      - 'scripts/update.py'
+      - 'config/**'
+      - '*.list'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-proxy-rules
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Check sources and test routing
+        run: python3 scripts/update.py
+      - name: Publish only validated changes
+        run: |
+          git add -- rules/YouTube.list rules/Google.list rules/Instagram.list sources.lock.json
+          if git diff --cached --quiet; then
+            echo 'All sources unchanged.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git diff --cached --stat >> "$GITHUB_STEP_SUMMARY"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update verified proxy rules and source hashes"
+          git push origin HEAD:main

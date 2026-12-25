@@ -1,0 +1,190 @@
+{
+  "Network/Speedtest": {
+    "count": 3619,
+    "sha256": "3be015416318c624c0f4053bf203db9ad6cf61eeb0c91e882805ba982b492b2d"
+  },
+  "YouTube": {
+    "count": 14,
+    "sha256": "6ebdb7e4f2b742c4b67f112071fe54e7267ee466bf8a745ad107a16893f3e548"
+  },
+  "Google": {
+    "count": 703,
+    "sha256": "11142b76e2b6ece8cb2bade513a9bb1f27773709f171aae3b1dca3ec710553a7"
+  },
+  "Instagram": {
+    "count": 76,
+    "sha256": "86cd24a51aa9a672aa1b29767a207edba66d8180a6663603743bdffec03026f4"
+  },
+  "Facebook": {
+    "count": 21,
+    "sha256": "bd714b4539988016db5a87fe0dff44f3a8d1658e925d534e07414d67627f4ff8"
+  },
+  "Meta": {
+    "count": 40,
+    "sha256": "8e88750fef48b4309f36774db1a5e0178a5b561233123fbbf0823482df79c007"
+  },
+  "HKBank/Proxy": {
+    "count": 5,
+    "sha256": "0a19157b464e174c531d3f9583a86ccffbd00927b99b3cf4e9d10ecfe122a660"
+  },
+  "HKBank/Direct": {
+    "count": 11,
+    "sha256": "d11d8c5635051520d40e64a1c699db1c76608abae74d7450d2b751a339db8e19"
+  },
+  "Media/Emby": {
+    "count": 13,
+    "sha256": "060a2f721e1ebdfb63247be32ecd14cbe7ce35ecedfe7d1edd349b457d3d9105"
+  },
+  "Education/Duolingo": {
+    "count": 2,
+    "sha256": "e231a4d6726f41eac634532ce0114df19e30417d272bd03f9cffc8080095fdc5"
+  },
+  "Media/TikTok": {
+    "count": 10,
+    "sha256": "b43a40ba7eef1b70f19cabe93975021cbf19a6786a35297049bb1993152f8edf"
+  },
+  "Media/Spotify": {
+    "count": 8,
+    "sha256": "322a45642c367926a86f9afa7db45c00f7b28b4888d4d63d882999ac722f24bb"
+  },
+  "Media/Taiwan": {
+    "count": 38,
+    "sha256": "0b170c4191adf580e8c3df340ed11c4bbe26c6862c8fbb88a482b122bff85211"
+  },
+  "Media/Global": {
+    "count": 338,
+    "sha256": "6eadadf022e877540838c835b7b5bb3743e48417fe103e28c83996a42c7d26eb"
+  },
+  "Telegram/Domain": {
+    "count": 14,
+    "sha256": "94c7002b8ba889ca5826a8d14f6de6b97acda43fc47bfb5a6c1413e6c5470d44"
+  },
+  "Telegram/Extra": {
+    "count": 46,
+    "sha256": "2c5c5fa04e00cb9ca64885d2f6a3d5c771fd4734507a8f0577ecbcb4a49a1b11"
+  },
+  "AI/General": {
+    "count": 61,
+    "sha256": "4775f74185824b87f39a75824f58b8aa158a487e4120b2b8c88a9842cc668cc2"
+  },
+  "AI/Apple": {
+    "count": 5,
+    "sha256": "379d3c3a9744ec4ad361bac2d0f6933fbc44af4579b025154f8e889d49a1f1e7"
+  },
+  "AI/AIGC": {
+    "count": 574,
+    "sha256": "f65e7ab28d661d77016278ee2d94509cd2cb7eb5278a06f66c20be13251c6f7a"
+  },
+  "Payments/PayPal": {
+    "count": 248,
+    "sha256": "254d4e6d23ce926fc3c5ed1e92640a54505bd247212641d3b5016f706f9f3ea8"
+  },
+  "Apple/APNs": {
+    "count": 13,
+    "sha256": "5b31420cbfc120e290baa7f74388a7bf6443aa931bebe8058bcbd57a26c676f0"
+  },
+  "Apple/CDN": {
+    "count": 159,
+    "sha256": "e37a156ca55702540ba05231be665c7d036fc5a3891e1fd9ab47be7953cd8cae"
+  },
+  "Apple/PrivateRelay": {
+    "count": 6,
+    "sha256": "e56e99530f0b8453369fe0ceb1d018e382195c6eeaab4a5cf3c4d75c7cd14a65"
+  },
+  "Apple/Services": {
+    "count": 25,
+    "sha256": "cf177566a26f8838a1ef78ed0c8d862cbbe5b62e65bee0fd2bd60b466af47b79"
+  },
+  "Apple/China": {
+    "count": 9,
+    "sha256": "2bdbe7f83d28aadc21e4b8a0b7286a5eb00d5731a697b6f60b5aa4202e934e9b"
+  },
+  "Microsoft/CDN": {
+    "count": 49,
+    "sha256": "80cffb1deaa0ddd04ecdc01eee3ce36d41ce5959e3c9fd21ab75898820295e16"
+  },
+  "Microsoft/Services": {
+    "count": 83,
+    "sha256": "bd43ce423572ba4f81a69833a3cc6891e9adbd11410c63ccf71a48fb1ae6ebdb"
+  },
+  "Network/CDN-domains": {
+    "count": 4704,
+    "sha256": "0f420d6df262fd1e86fb23afa7d319c8a481f1909938c9d4e0134e85bd863506"
+  },
+  "Network/CDN": {
+    "count": 85,
+    "sha256": "c29d61030a54867813807ffdf702275d1775708c4afd0730c59066905a76f577"
+  },
+  "Network/Global": {
+    "count": 1278,
+    "sha256": "9f921c65d9b43aa9ba0c8dd42f2442e982cc8128e18a2c0e6f78b3df4c64f64f"
+  },
+  "Media/Netease": {
+    "count": 4,
+    "sha256": "c00ede093df5681f56b79b8e17d03ffa00e3e0d31fb2a85534f0f12293d3d10f"
+  },
+  "Network/Downloads-domains": {
+    "count": 1971,
+    "sha256": "844978b69d48fb5d19a0a7cf8dfd52fc427b2e420b1975cca283c0346c00ec61"
+  },
+  "Network/Downloads": {
+    "count": 10,
+    "sha256": "d42c7e531614521562dc334ce2138aee7bd15a71a2a7e5c84960206f7468864a"
+  },
+  "Local/LAN": {
+    "count": 49,
+    "sha256": "b007f9f7a12ad142f015ef8badb8baf42c976a4f4b32d9547c4a2cd109776028"
+  },
+  "Local/China": {
+    "count": 881,
+    "sha256": "e9a51864b154fe8b072bb194180c0733eed0565b801b721cc8a486dc38165787"
+  },
+  "Local/Direct": {
+    "count": 219,
+    "sha256": "0d44b1fd2231e8266f923383d3e8c7e5c62f4e57254a3971f0b9fd1db57316d1"
+  },
+  "Network/CDN-IP": {
+    "count": 3,
+    "sha256": "2ce94566c3a761dca1199d08f946a86f7ecfc68d75304d3e03832601aa309051"
+  },
+  "Telegram/IP": {
+    "count": 13,
+    "sha256": "8d3b40919077970b813fe6fc1a74877d9ac72c22436c37bedeed51a8e4bb5fcb"
+  },
+  "Telegram/ASN": {
+    "count": 5,
+    "sha256": "632e6adcb71aa0074056530458fe293b96d38f55678fcf5afa0b0239ea7187f2"
+  },
+  "Media/Taiwan-IP": {
+    "count": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Media/Global-IP": {
+    "count": 19,
+    "sha256": "89ebddf43eb095c8c5d43e34c0df9b4c80ff2bc3b2c0189a3378401e30dc2ee0"
+  },
+  "Network/Downloads-IP": {
+    "count": 11,
+    "sha256": "d971cd800c5b83d2faf652271a166c7705f12099d30775fbabe2ae45cb142978"
+  },
+  "Media/Netease-IP": {
+    "count": 17,
+    "sha256": "c04e5e0a7fa1753070fd82e5936af18f5f0c5b405ece94e0f47c22210613d29f"
+  },
+  "Local/LAN-IP": {
+    "count": 11,
+    "sha256": "7e3165aa08381a85a8abc7fb1b66ad15542cc7160cad66c22b156061a80b4e41"
+  },
+  "Local/China-IP": {
+    "count": 2,
+    "sha256": "f98058b426afb37364388ac19e56092468482a33ff2930751c6e3104ccaca951"
+  },
+  "Local/IPv4": {
+    "count": 3862,
+    "sha256": "402bcea48d7a42c59e1d3f45a04ef42f853b9d63a195e7524d875c647ac889cf"
+  },
+  "Local/IPv6": {
+    "count": 1536,
+    "sha256": "87aaded0560d4a18170d45a52f1cba2bc292d2ab7836709161b75aef25196938"
+  }
+}
