@@ -1,7 +1,7 @@
 {
   "Network/Speedtest": {
-    "count": 3619,
-    "sha256": "3be015416318c624c0f4053bf203db9ad6cf61eeb0c91e882805ba982b492b2d"
+    "count": 3621,
+    "sha256": "c5ba1fce93abcd94df200c1eb29eedf0eddf83359ce9be2ec5a6943978382754"
   },
   "YouTube": {
     "count": 14,
@@ -72,8 +72,8 @@
     "sha256": "379d3c3a9744ec4ad361bac2d0f6933fbc44af4579b025154f8e889d49a1f1e7"
   },
   "AI/AIGC": {
-    "count": 574,
-    "sha256": "f65e7ab28d661d77016278ee2d94509cd2cb7eb5278a06f66c20be13251c6f7a"
+    "count": 578,
+    "sha256": "620a4bc9a902c95dc0a3abcbcea0059e4263512bc4ebca1271437caa51c49c22"
   },
   "Payments/PayPal": {
     "count": 248,
@@ -108,8 +108,8 @@
     "sha256": "bd43ce423572ba4f81a69833a3cc6891e9adbd11410c63ccf71a48fb1ae6ebdb"
   },
   "Network/CDN-domains": {
-    "count": 4704,
-    "sha256": "0f420d6df262fd1e86fb23afa7d319c8a481f1909938c9d4e0134e85bd863506"
+    "count": 4707,
+    "sha256": "e48a58ec00c4e5dece5dd40f9fc549ae900b0b6656fcef0bb7332020f07c02de"
   },
   "Network/CDN": {
     "count": 85,
@@ -124,8 +124,8 @@
     "sha256": "c00ede093df5681f56b79b8e17d03ffa00e3e0d31fb2a85534f0f12293d3d10f"
   },
   "Network/Downloads-domains": {
-    "count": 1971,
-    "sha256": "844978b69d48fb5d19a0a7cf8dfd52fc427b2e420b1975cca283c0346c00ec61"
+    "count": 1970,
+    "sha256": "a77c40205da549ae50b3f8a7554f6a856b355342a09b65821924d1927f4af60a"
   },
   "Network/Downloads": {
     "count": 10,
@@ -136,8 +136,8 @@
     "sha256": "b007f9f7a12ad142f015ef8badb8baf42c976a4f4b32d9547c4a2cd109776028"
   },
   "Local/China": {
-    "count": 881,
-    "sha256": "e9a51864b154fe8b072bb194180c0733eed0565b801b721cc8a486dc38165787"
+    "count": 883,
+    "sha256": "0afb8a477480c9b3e26862cdbba3ccd0012ebde28a7722a5aa6515d116e3ea24"
   },
   "Local/Direct": {
     "count": 219,
@@ -180,11 +180,11 @@
     "sha256": "f98058b426afb37364388ac19e56092468482a33ff2930751c6e3104ccaca951"
   },
   "Local/IPv4": {
-    "count": 3865,
-    "sha256": "bcf02bd2b820a09ce6a894df49c262f0f715677886a98209d04b0f0660282873"
+    "count": 3866,
+    "sha256": "ba12d11666e0a15a1e2a1cfe2bc23a7b5eec691daead95f5f1dd1872a5a9ad5b"
   },
   "Local/IPv6": {
-    "count": 1658,
-    "sha256": "1dddd9512430a2e747342bcd371c1a2fde7674decfd937f66406e3f370af2d6e"
+    "count": 1305,
+    "sha256": "1327256a8edfa21c65e46868806ade64ad8b4bc40bdf513e1976beb5cf089084"
   }
 }
