@@ -72,8 +72,8 @@
     "sha256": "379d3c3a9744ec4ad361bac2d0f6933fbc44af4579b025154f8e889d49a1f1e7"
   },
   "AI/AIGC": {
-    "count": 578,
-    "sha256": "620a4bc9a902c95dc0a3abcbcea0059e4263512bc4ebca1271437caa51c49c22"
+    "count": 577,
+    "sha256": "118327b14720896da85e65e43c3823045886376dd09de00d6b99eb9acf55c064"
   },
   "Payments/PayPal": {
     "count": 248,
@@ -108,8 +108,8 @@
     "sha256": "bd43ce423572ba4f81a69833a3cc6891e9adbd11410c63ccf71a48fb1ae6ebdb"
   },
   "Network/CDN-domains": {
-    "count": 4707,
-    "sha256": "e48a58ec00c4e5dece5dd40f9fc549ae900b0b6656fcef0bb7332020f07c02de"
+    "count": 4711,
+    "sha256": "f19295884c0892527c12e8449c638b18c85b0dc4b91220c192af9585ae3bd0b6"
   },
   "Network/CDN": {
     "count": 85,
@@ -136,8 +136,8 @@
     "sha256": "b007f9f7a12ad142f015ef8badb8baf42c976a4f4b32d9547c4a2cd109776028"
   },
   "Local/China": {
-    "count": 883,
-    "sha256": "0afb8a477480c9b3e26862cdbba3ccd0012ebde28a7722a5aa6515d116e3ea24"
+    "count": 928,
+    "sha256": "b2f1f1ffac29211b7c335ee74b7b327bbc83c47a551eb388e864b8ee2950df0d"
   },
   "Local/Direct": {
     "count": 219,
@@ -184,7 +184,7 @@
     "sha256": "ba12d11666e0a15a1e2a1cfe2bc23a7b5eec691daead95f5f1dd1872a5a9ad5b"
   },
   "Local/IPv6": {
-    "count": 1305,
-    "sha256": "1327256a8edfa21c65e46868806ade64ad8b4bc40bdf513e1976beb5cf089084"
+    "count": 1321,
+    "sha256": "443eb678cf9694e4b55d93f5c99e09d4b94700a13c92697b17a81a0857b3132c"
   }
 }
