@@ -1,7 +1,7 @@
 {
   "Network/Speedtest": {
-    "count": 3622,
-    "sha256": "23c6e7f73f3259ee158fce2eab9df8cc435b32986684c90e15cc42f3894d9bd2"
+    "count": 3624,
+    "sha256": "e2323bbbd0fd0348d28175dbfe8345a56408c7bd8d0877f30f4eca2b3255d2a4"
   },
   "YouTube": {
     "count": 14,
@@ -180,11 +180,11 @@
     "sha256": "f98058b426afb37364388ac19e56092468482a33ff2930751c6e3104ccaca951"
   },
   "Local/IPv4": {
-    "count": 3863,
-    "sha256": "8e94b5fae1cc3640ee8c89c9a7a9c49ec4aae2c252b02a6fa0da3de8cd402bd9"
+    "count": 3860,
+    "sha256": "ca2d5cbc741e73e9aceb20471cbd37d9f7dbd5dbc39b762d9ce5a34dbe710af3"
   },
   "Local/IPv6": {
-    "count": 1289,
-    "sha256": "136287a2159545dd389f1dea4f62d484dd4834701253c3d619ef10e7d1b02383"
+    "count": 1290,
+    "sha256": "1f455bd944150f657940766f14e29c7df5a6fbf57d9848a56f51ef19b8606b2d"
   }
 }
