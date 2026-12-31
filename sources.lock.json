@@ -1,7 +1,7 @@
 {
   "Network/Speedtest": {
-    "count": 3624,
-    "sha256": "e2323bbbd0fd0348d28175dbfe8345a56408c7bd8d0877f30f4eca2b3255d2a4"
+    "count": 3625,
+    "sha256": "f1b79c3b30ab51ff47494cc2936014cb2f24920606e5481f59209c6572ce9d61"
   },
   "YouTube": {
     "count": 14,
@@ -72,8 +72,8 @@
     "sha256": "379d3c3a9744ec4ad361bac2d0f6933fbc44af4579b025154f8e889d49a1f1e7"
   },
   "AI/AIGC": {
-    "count": 577,
-    "sha256": "118327b14720896da85e65e43c3823045886376dd09de00d6b99eb9acf55c064"
+    "count": 583,
+    "sha256": "1967585cc293c41626f49ea6f5a06380fbe9220216cb0899dcf95e45ecf921db"
   },
   "Payments/PayPal": {
     "count": 248,
@@ -108,8 +108,8 @@
     "sha256": "bd43ce423572ba4f81a69833a3cc6891e9adbd11410c63ccf71a48fb1ae6ebdb"
   },
   "Network/CDN-domains": {
-    "count": 4711,
-    "sha256": "f19295884c0892527c12e8449c638b18c85b0dc4b91220c192af9585ae3bd0b6"
+    "count": 4712,
+    "sha256": "1eec6ee90871dc7ae31e8cd33804122edcfc807d31cad21695c13c618d376b55"
   },
   "Network/CDN": {
     "count": 85,
@@ -125,7 +125,7 @@
   },
   "Network/Downloads-domains": {
     "count": 1970,
-    "sha256": "a77c40205da549ae50b3f8a7554f6a856b355342a09b65821924d1927f4af60a"
+    "sha256": "ac2428edea8ca12b199dd7c0ba5507c7a78ab93ab552b23ee4ebb72e7677a7f7"
   },
   "Network/Downloads": {
     "count": 10,
@@ -136,8 +136,8 @@
     "sha256": "b007f9f7a12ad142f015ef8badb8baf42c976a4f4b32d9547c4a2cd109776028"
   },
   "Local/China": {
-    "count": 928,
-    "sha256": "b2f1f1ffac29211b7c335ee74b7b327bbc83c47a551eb388e864b8ee2950df0d"
+    "count": 933,
+    "sha256": "f1166be59bb3d54100a18087922426582e5a5bd25fee3c3e976b1eb9e2451f54"
   },
   "Local/Direct": {
     "count": 219,
@@ -184,7 +184,7 @@
     "sha256": "ca2d5cbc741e73e9aceb20471cbd37d9f7dbd5dbc39b762d9ce5a34dbe710af3"
   },
   "Local/IPv6": {
-    "count": 1290,
-    "sha256": "1f455bd944150f657940766f14e29c7df5a6fbf57d9848a56f51ef19b8606b2d"
+    "count": 1305,
+    "sha256": "e99ebad09588793f15cc57256bd558b3246dbe9e676d16957abbd005938ad021"
   }
 }
